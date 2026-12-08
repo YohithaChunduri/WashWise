@@ -1,0 +1,5 @@
+StudentName,RoomNumber,Machine,Date,TimeSlot,Token,Status
+abc,101,Machine 1,2026-11-28,02:00 PM - 03:00 PM,WW1795854881076,Cancelled
+ramu,209,Machine 2,2026-12-09,11:00 AM - 12:00 PM,WW1795855268442,Cancelled
+ravi,342,Machine 3,2026-12-04,01:00 PM - 02:00 PM,WWd840539ab234411e89d5cfaed0224701,Booked
+rakesh,210,Machine 2,2026-12-09,10:00 AM - 11:00 AM,WWb34f908eb3224df98f46c96eb044bac9,Booked
