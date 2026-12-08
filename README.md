@@ -27,8 +27,7 @@ The project focuses on making laundry management more convenient through a simpl
 
 - Java
 - Object-Oriented Programming (OOP)
-- [Add database technology, if applicable]
-- [Add GUI technology, if applicable]
+- JavaFX
 
 ## 📂 Project Structure
 
